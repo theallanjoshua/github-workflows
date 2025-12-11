@@ -29,6 +29,6 @@ on:
 
 jobs:
   call-reusable-workflow:
-    uses: theallanjoshua/ci-cd-workflows/.github/workflows/publish-pnpm-repo-to-npm-registry.yml@v1
+    uses: theallanjoshua/ci-cd-workflows/.github/workflows/publish-pnpm-repo-to-npm-registry.yml@main
     with:
       branch: main # Optional: Specify the branch to push version changes to
