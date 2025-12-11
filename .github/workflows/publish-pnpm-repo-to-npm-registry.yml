@@ -24,7 +24,7 @@ jobs:
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 'lts' # Use the latest stable LTS version of Node.js
+          node-version: 'lts/*' # Use the latest stable LTS version of Node.js
           registry-url: 'https://registry.npmjs.org'
 
       - name: Install latest pnpm & npm
